@@ -48,7 +48,7 @@
 
 | プロジェクト | 説明 | 使用技術 |
 | --- | --- | --- |
-| [Rust Chat app](https://github.com/0ssuk4wa/rust-core) | Simple chat app | Rust |
+| [Rust Chat app](https://github.com/0ssuk4wa/rust-core) | Simple P2P chat app | Rust |
 | [ssh-honeypot](https://github.com/0ssuk4wa/ssh-honeypot) | A small SSH honeypot with a live dashboard. | Python
 | [daily-quest](https://github.com/0ssuk4wa/daily-quest) | A personal, gamified daily checklist dashboard that runs locally in your browser. | React
 
